@@ -2,7 +2,6 @@
 // Task Manager Flutter Application - Task Statistics Screen
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import '../models/task.dart';
 import '../services/task_service.dart';
 import '../widgets/statistics_card.dart';
 import '../widgets/category_chart.dart';
@@ -318,13 +317,9 @@ class _TaskStatisticsScreenState extends State<TaskStatisticsScreen>
   Widget _buildChartsSection() {
     return Column(
       children: [
-        PriorityChart(statistics: _statistics),
-        const SizedBox(height: 20),
         CategoryChart(statistics: _statistics),
         const SizedBox(height: 20),
-        ProductivityChartWidget(taskService: _taskService),
-      ],
-    );
+        ProductivityChart(taskService: _taskService),
       ],
     );
   }
