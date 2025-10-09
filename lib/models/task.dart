@@ -1,3 +1,5 @@
+// Private Project for GitHub Portfolio
+// Task Manager Flutter Application - Task Model
 import 'package:flutter/material.dart';
 
 /// Task priority levels

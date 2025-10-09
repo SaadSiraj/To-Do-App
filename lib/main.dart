@@ -1,3 +1,5 @@
+// Private Project for GitHub Portfolio
+// Task Manager Flutter Application
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'screens/task_list_screen.dart';

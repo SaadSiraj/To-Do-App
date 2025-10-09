@@ -1,3 +1,5 @@
+// Private Project for GitHub Portfolio
+// Task Manager Flutter Application - Task Card Widget
 import 'package:flutter/material.dart';
 import '../models/task.dart';
 

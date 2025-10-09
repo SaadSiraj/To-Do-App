@@ -1,8 +1,8 @@
 name: task_manager
-description: "A comprehensive task management Flutter application with beautiful UI and advanced features."
+description: "A comprehensive task management Flutter application with beautiful UI and advanced features. Private project for GitHub portfolio."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
-publish_to: "none" # Remove this line if you wish to publish to pub.dev
+publish_to: "none" # Private project - not intended for public distribution
 
 # The following defines the version and build number for your application.
 # A version number is three numbers separated by dots, like 1.2.43

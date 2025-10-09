@@ -1,6 +1,7 @@
+<!-- Private Project for GitHub Portfolio - Task Manager Flutter Application -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
-        android:label="freelancing"
+        android:label="Task Manager - Private Project"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

@@ -1,5 +1,7 @@
 # Task Manager - Flutter Application
 
+> **Private Project for GitHub** - This is a private repository for personal development and portfolio purposes.
+
 A comprehensive task management Flutter application with beautiful UI, advanced features, and productivity analytics.
 
 ## 🚀 Features
@@ -231,7 +233,7 @@ We welcome contributions! Please feel free to submit a Pull Request.
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+> **Private Project** - This is a private repository for personal development and portfolio purposes. Not intended for public distribution.
 
 ## 🙏 Acknowledgments
 

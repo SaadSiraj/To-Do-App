@@ -1,3 +1,5 @@
+// Private Project for GitHub Portfolio
+// Task Manager Flutter Application - Task Search Bar Widget
 import 'package:flutter/material.dart';
 
 /// Search bar widget for filtering tasks

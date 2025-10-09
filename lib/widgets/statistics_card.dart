@@ -1,3 +1,5 @@
+// Private Project for GitHub Portfolio
+// Task Manager Flutter Application - Statistics Card Widget
 import 'package:flutter/material.dart';
 
 /// Card widget for displaying statistics

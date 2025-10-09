@@ -1,9 +1,10 @@
+// Private Project for GitHub Portfolio
+// Task Manager Flutter Application - Task Statistics Screen
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import '../models/task.dart';
 import '../services/task_service.dart';
 import '../widgets/statistics_card.dart';
-import '../widgets/priority_chart.dart';
 import '../widgets/category_chart.dart';
 import '../widgets/productivity_chart.dart';
 

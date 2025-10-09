@@ -1,3 +1,5 @@
+// Private Project for GitHub Portfolio
+// Task Manager Flutter Application - Productivity Chart Widget
 import 'package:flutter/material.dart';
 import '../services/task_service.dart';
 

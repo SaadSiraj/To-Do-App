@@ -1,11 +1,11 @@
 {
-    "name": "freelancing",
-    "short_name": "freelancing",
+    "name": "Task Manager - Private Project",
+    "short_name": "Task Manager",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "description": "Task Manager - Private Project for GitHub Portfolio",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
